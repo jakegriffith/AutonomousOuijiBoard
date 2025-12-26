@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous Ouija Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">OUIJA BOARD</h1>
+        <div class="board">
+            <div class="letter-row">
+                <div class="letter" data-letter="A">A</div>
+                <div class="letter" data-letter="B">B</div>
+                <div class="letter" data-letter="C">C</div>
+                <div class="letter" data-letter="D">D</div>
+                <div class="letter" data-letter="E">E</div>
+                <div class="letter" data-letter="F">F</div>
+                <div class="letter" data-letter="G">G</div>
+                <div class="letter" data-letter="H">H</div>
+                <div class="letter" data-letter="I">I</div>
+                <div class="letter" data-letter="J">J</div>
+                <div class="letter" data-letter="K">K</div>
+                <div class="letter" data-letter="L">L</div>
+                <div class="letter" data-letter="M">M</div>
+            </div>
+            <div class="letter-row">
+                <div class="letter" data-letter="N">N</div>
+                <div class="letter" data-letter="O">O</div>
+                <div class="letter" data-letter="P">P</div>
+                <div class="letter" data-letter="Q">Q</div>
+                <div class="letter" data-letter="R">R</div>
+                <div class="letter" data-letter="S">S</div>
+                <div class="letter" data-letter="T">T</div>
+                <div class="letter" data-letter="U">U</div>
+                <div class="letter" data-letter="V">V</div>
+                <div class="letter" data-letter="W">W</div>
+                <div class="letter" data-letter="X">X</div>
+                <div class="letter" data-letter="Y">Y</div>
+                <div class="letter" data-letter="Z">Z</div>
+            </div>
+            <div class="letter-row">
+                <div class="letter number" data-letter="0">0</div>
+                <div class="letter number" data-letter="1">1</div>
+                <div class="letter number" data-letter="2">2</div>
+                <div class="letter number" data-letter="3">3</div>
+                <div class="letter number" data-letter="4">4</div>
+                <div class="letter number" data-letter="5">5</div>
+                <div class="letter number" data-letter="6">6</div>
+                <div class="letter number" data-letter="7">7</div>
+                <div class="letter number" data-letter="8">8</div>
+                <div class="letter number" data-letter="9">9</div>
+            </div>
+            <div class="letter-row special-row">
+                <div class="letter special" data-letter="YES">YES</div>
+                <div class="letter special" data-letter="NO">NO</div>
+                <div class="letter special" data-letter="GOODBYE">GOODBYE</div>
+            </div>
+            <div class="planchette" id="planchette">
+                <div class="triangle">▼</div>
+            </div>
+        </div>
+        <div class="message-display">
+            <h2>Message from the spirits:</h2>
+            <div id="message"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
